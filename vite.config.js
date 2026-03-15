@@ -5,4 +5,6 @@ import react from '@vitejs/plugin-react'
 export default defineConfig({
  base: './', // hace rutas relativas en index.html (mejor)
   plugins: [react()],
+   base: '/globalweb/'
 })
+
