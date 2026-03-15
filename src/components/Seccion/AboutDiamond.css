@@ -1,0 +1,86 @@
+/* AboutDiamond.css */
+.diamond-root {
+  position: relative;
+  display: inline-block;
+  filter: drop-shadow(0 14px 30px rgba(10, 10, 10, 0.12));
+}
+
+/* borde/forma verde detrás */
+.green-frame {
+  position: absolute;
+  left: -8%;
+  top: -8%;
+  width: 116%;
+  height: 116%;
+  background: #11933f;
+  transform: rotate(45deg);
+  border-radius: 28px;
+  z-index: 1;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+  pointer-events: none;
+}
+
+/* capa blanca interior para separacion */
+.green-frame::before {
+  content: "";
+  position: absolute;
+  left: 6%;
+  top: 6%;
+  width: 88%;
+  height: 88%;
+  background: #fff;
+  border-radius: 20px;
+  z-index: 2;
+  box-shadow: 0 8px 22px rgba(0,0,0,0.06);
+  pointer-events: none;
+}
+
+/* rombo que recorta la imagen */
+.diamond {
+  position: absolute;
+  left: 8%;
+  top: 8%;
+  width: 84%;
+  height: 84%;
+  transform: rotate(45deg);
+  overflow: hidden;
+  z-index: 3;
+  border-radius: 18px;
+  box-shadow: inset 0 0 0 1px rgba(0,0,0,0.03);
+}
+
+/* imagen dentro del rombo (rota al contrario para verse recta) */
+.diamond-img {
+  display: block;
+  width: 150%;
+  height: 73%;
+  object-fit: cover;
+  transform: rotate(-45deg) translate(-20%, -8%);
+  transform-origin: center;
+}
+
+/* cuadricula punteada decorativa */
+.dotted-grid {
+  position: absolute;
+  right: -6%;
+  bottom: -4%;
+  width: 120px;
+  height: 120px;
+  z-index: 0;
+  background-image: radial-gradient(circle, rgba(15,73,162,0.12) 1px, transparent 1px);
+  background-size: 10px 10px;
+  opacity: 1;
+  pointer-events: none;
+}
+
+/* responsive */
+@media (max-width: 1024px) {
+  .diamond-root { width: 300px !important; height: 300px !important; }
+  .dotted-grid { width: 100px; height: 100px; right: -4%; bottom: -3%; }
+}
+@media (max-width: 768px) {
+  .diamond-root { width: 220px !important; height: 220px !important; }
+  .green-frame { left: -10%; top: -10%; width: 120%; height: 120%; }
+  .diamond { left: 10%; top: 10%; width: 80%; height: 80%; }
+  .dotted-grid { display: none; }
+}

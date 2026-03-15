@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --gmblue: #0046A6;
+  --gmgreen: #59BA1F;
+  --gmpurple: #6B36FF;
+  --gmceleste: #46C8FF;
+  --gmtext: #2D2D2D;
+  --surface: #ffffff;
+}
+
+/* resets suaves */
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{
+  font-family: "Poppins", Arial, sans-serif;
+  color: var(--gmtext);
+  background: var(--surface); /* blanco limpio por defecto */
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* contenedor centrado */
+.container-max {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+/* helpers pequeños */
+.text-gmblue { color: var(--gmblue); }
+.bg-gmblue { background-color: var(--gmblue); }
+.bg-gmpurple { background-color: var(--gmpurple); }
+.bg-gmgreen { background-color: var(--gmgreen); }
+.bg-gmceleste { background-color: var(--gmceleste); }
+
+
+
+

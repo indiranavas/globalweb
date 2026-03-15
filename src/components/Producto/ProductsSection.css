@@ -1,0 +1,15 @@
+/* Productos: estilos pequeños complementarios */
+
+/* contenedor cuadrado interior (la imagen queda centrada y recortada) */
+.square-frame {
+  border-radius: 6px; /* el cuadradito blanco dentro del círculo */
+  box-shadow: 0 4px 14px rgba(16,24,40,0.06);
+}
+
+/* Si quieres que la imagen dentro del cuadrado tenga borde blanco y que sobresalga un poco: */
+/* .square-frame { padding: 6px; background: #fff; } */
+
+/* Opcional: reducir la imagen en pantallas pequeñas */
+@media (max-width: 640px) {
+  .square-frame { width: 96px !important; height: 96px !important; }
+}

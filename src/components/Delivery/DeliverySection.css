@@ -1,0 +1,127 @@
+/* DeliverySection.css */
+.delivery-section{
+  padding: 80px 0 100px 0;
+  background: #d7c0c00f;
+  position: relative;
+}
+
+.delivery-inner{
+  max-width: 1180px;
+  margin: 0 auto;
+  display: flex;
+  gap: 48px;
+  align-items: center; /* centra verticalmente el contenido a la derecha */
+  padding: 0 20px;
+}
+
+/* imagen izquierda */
+.delivery-image-wrap{
+  flex: 1 1 48%;
+  min-width: 240px;
+  max-width: 48%;
+  position: relative;
+  height: 360px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #f3f3f3;
+}
+
+.delivery-image{
+  width: 100%;
+  height: 120%;
+  object-fit: cover;
+  display: block;
+}
+
+/* barra azul en la base de la imagen */
+.delivery-image-bar{
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 28px;
+  background: #0b2b7a; /* azul oscuro de la barra (ajusta si quieres otro) */
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+}
+
+/* contenido derecho */
+.delivery-content{
+  flex: 1 1 48%;
+  max-width: 48%;
+  text-align: center;
+  padding: 10px 24px;
+}
+
+.delivery-title{
+  font-size: 28px;
+  color: #0b2b7a; /* color título (azul) */
+  margin: 0 0 14px 0;
+  font-weight: 700;
+}
+
+.delivery-text{
+  color: #6b7280;
+  font-size: 15px;
+  line-height: 1.7;
+  max-width: 520px;
+  margin: 0 auto 32px auto;
+}
+
+/* icono / camión */
+.delivery-icon{
+  margin-top: 6px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* botón WhatsApp flotante centrado abajo (se superpone levemente) */
+.delivery-whatsapp{
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -36px;
+
+  color: #fff;
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  padding: 26px 28px;
+  border-radius: 999px;
+ 
+  text-decoration: none;
+  font-weight: 700;
+  z-index: 10;
+}
+
+/* texto del botón */
+.delivery-whatsapp .whats-text{
+  font-size: 16px;
+}
+
+/* responsive: apilar en mobile */
+@media (max-width: 880px){
+  .delivery-inner{
+    flex-direction: column;
+    gap: 20px;
+    align-items: stretch;
+  }
+  .delivery-image-wrap,
+  .delivery-content{
+    max-width: 100%;
+    flex: none;
+    width: 100%;
+  }
+  .delivery-image-wrap{
+    height: 300px;
+  }
+  .delivery-content{
+    padding: 20px 10px 60px 10px;
+    text-align: center;
+  }
+  .delivery-whatsapp{
+    bottom: -26px;
+  }
+}
